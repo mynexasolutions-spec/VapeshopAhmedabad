@@ -8,7 +8,7 @@ import { locations } from '../data/locations';
 import { products } from '../data/products';
 import { landings } from '../data/landings';
 
-const FOOTER_AREAS = ['cyber-city', 'cyber-hub', 'golf-course-road', 'sohna-road', 'mg-road', 'dlf-phase-3', 'udyog-vihar', 'sector-29'];
+const FOOTER_AREAS = ['sg-highway', 'bodakdev', 'sindhu-bhavan-road', 'prahlad-nagar', 'satellite', 'navrangpura', 'cg-road', 'bopal'];
 
 // Only what the header search box needs (keeps product descriptions out of the browser bundle).
 const SEARCH_PRODUCTS = products.map(({ slug, title, image, price, category }) => ({ slug, title, image, price, category }));
@@ -16,10 +16,10 @@ const SEARCH_PRODUCTS = products.map(({ slug, title, image, price, category }) =
 export const metadata = {
   ...(SITE.url ? { metadataBase: new URL(SITE.url) } : {}),
   title: {
-    default: "Vape Shop Gurugram | Disposable Vapes, Pods & Kits",
-    template: "%s | Vape Shop Gurugram"
+    default: "Vape Shop Ahmedabad | Disposable Vapes, Pods & Kits",
+    template: "%s | Vape Shop Ahmedabad"
   },
-  description: "Original disposable vapes, vape kits, pods & TEREA sticks in Gurugram (Gurgaon). Elf Bar, AAOK, IGET & VOOPOO with 30-40 min delivery, COD & UPI.",
+  description: "Original disposable vapes, vape kits, pods & TEREA sticks in Ahmedabad (Amdavad), Gujarat. Elf Bar, AAOK, IGET & VOOPOO with 30-40 min delivery, COD & UPI.",
   authors: [{ name: SITE.name }],
   creator: SITE.name,
   publisher: SITE.name,
@@ -28,26 +28,26 @@ export const metadata = {
     type: "website",
     locale: "en_IN",
     siteName: SITE.name,
-    title: "Vape Shop Gurugram | Disposable Vapes, Pods & Kits",
-    description: "Original disposable vapes, vape kits, pods & TEREA sticks in Gurugram (Gurgaon). Elf Bar, AAOK, IGET & VOOPOO with 30-40 min delivery, COD & UPI.",
+    title: "Vape Shop Ahmedabad | Disposable Vapes, Pods & Kits",
+    description: "Original disposable vapes, vape kits, pods & TEREA sticks in Ahmedabad (Amdavad), Gujarat. Elf Bar, AAOK, IGET & VOOPOO with 30-40 min delivery, COD & UPI.",
     images: shareImages([
       {
         url: "/assets/og-logo.jpg",
         width: 1200,
         height: 630,
-        alt: "Vape Shop Gurugram Logo",
+        alt: "Vape Shop Ahmedabad Logo",
       },
     ]),
   },
   twitter: {
     card: "summary_large_image",
-    title: "Vape Shop Gurugram | Disposable Vapes, Pods & Kits",
-    description: "Original disposable vapes, vape kits, pods & TEREA sticks in Gurugram (Gurgaon). Elf Bar, AAOK, IGET & VOOPOO with 30-40 min delivery, COD & UPI.",
+    title: "Vape Shop Ahmedabad | Disposable Vapes, Pods & Kits",
+    description: "Original disposable vapes, vape kits, pods & TEREA sticks in Ahmedabad (Amdavad), Gujarat. Elf Bar, AAOK, IGET & VOOPOO with 30-40 min delivery, COD & UPI.",
     images: shareImages(["/assets/og-logo.jpg"]),
   },
   other: {
     "geo.region": SITE.stateCode,
-    "geo.placename": "Gurugram, Haryana, India",
+    "geo.placename": "Ahmedabad, Gujarat, India",
     "geo.position": `${SITE.geo.lat};${SITE.geo.lng}`,
     "ICBM": `${SITE.geo.lat}, ${SITE.geo.lng}`
   }
@@ -59,7 +59,7 @@ export default function RootLayout({ children }) {
     "@type": "Store",
     "@id": abs("/#store"),
     "name": SITE.name,
-    "alternateName": "Vape Shop Gurgaon",
+    "alternateName": "Vape Shop Amdavad",
     "image": abs("/assets/logo.png"),
     "url": SITE.url || undefined,
     "telephone": SITE.phoneE164,
@@ -78,8 +78,8 @@ export default function RootLayout({ children }) {
       "longitude": SITE.geo.lng
     },
     "areaServed": [
-      { "@type": "City", "name": "Gurugram", "alternateName": "Gurgaon" },
-      ...locations.map((l) => ({ "@type": "Place", "name": `${l.name}, Gurugram, Haryana` }))
+      { "@type": "City", "name": "Ahmedabad", "alternateName": "Amdavad" },
+      ...locations.map((l) => ({ "@type": "Place", "name": `${l.name}, Ahmedabad, Gujarat` }))
     ],
     "openingHoursSpecification": {
       "@type": "OpeningHoursSpecification",
@@ -103,6 +103,12 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        <link
+          rel="stylesheet"
+          href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
+        />
         {SEO_INDEXABLE && (
           <script
             type="application/ld+json"
@@ -113,13 +119,12 @@ export default function RootLayout({ children }) {
       <body>
         <CartProvider>
           <div className="top-bar">
-            <a href="https://wa.me/917082956915" target="_blank" rel="noreferrer" className="top-bar-link">
+            <a href="https://wa.me/919664366017" target="_blank" rel="noreferrer" className="top-bar-link">
               <span className="pulse-dot"></span>
               <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" style={{ marginRight: '6px' }}>
                 <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/>
               </svg>
-              <span>Order Only on WhatsApp - <strong>+91 7082956915
-</strong></span>
+              <span>Order Only on WhatsApp - <strong>+91 96643 66017</strong></span>
             </a>
           </div>
 
@@ -131,10 +136,10 @@ export default function RootLayout({ children }) {
             <div className="container footer-grid">
               <div className="footer-col brand-col">
                 <div className="footer-brand-title">
-                  <Image src="/assets/logo.webp" alt="Vape Shop Gurugram Logo" className="footer-brand-logo" width={600} height={200} />
+                  <Image src="/assets/logo.webp" alt="Vape Shop Ahmedabad Logo" className="footer-brand-logo" width={600} height={200} />
                 </div>
                 <p className="footer-brand-desc">
-                  #1 trusted vape store in Gurugram (Gurgaon). Premium disposable vapes, vape kits & pods with fast express delivery to Cyber City, Cyber Hub, Golf Course Road, Sohna Road and every sector.
+                  #1 trusted vape store in Ahmedabad (Amdavad), Gujarat. Premium disposable vapes, vape kits &amp; pods with fast express delivery to SG Highway, Bodakdev, Prahlad Nagar, Satellite, CG Road and every area.
                 </p>
                 <div className="footer-contact-info">
                   <p className="footer-info-row">
@@ -142,14 +147,13 @@ export default function RootLayout({ children }) {
                       <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
                       <circle cx="12" cy="10" r="3"></circle>
                     </svg>
-                    <span>Gurugram (Gurgaon), Haryana, India</span>
+                    <span>SG Highway, Bodakdev, Ahmedabad, Gujarat 380054, India</span>
                   </p>
-                  <a href="https://wa.me/917082956915" target="_blank" rel="noreferrer" className="footer-info-row footer-wa-link">
+                  <a href="https://wa.me/919664366017" target="_blank" rel="noreferrer" className="footer-info-row footer-wa-link">
                     <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
                       <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/>
                     </svg>
-                    <span>+91 7082956915
- (Order on WhatsApp)</span>
+                    <span>+91 96643 66017 (Order on WhatsApp)</span>
                   </a>
                 </div>
               </div>
@@ -170,7 +174,7 @@ export default function RootLayout({ children }) {
 
               <div className="footer-col">
                 <h4>Customer Support</h4>
-                <a href="https://wa.me/917082956915" target="_blank" rel="noreferrer">WhatsApp 24/7 Support</a>
+                <a href="https://wa.me/919664366017" target="_blank" rel="noreferrer">WhatsApp 24/7 Support</a>
                 <Link href="/contact">Contact Us</Link>
                 <Link href="/faq">FAQ</Link>
                 <Link href="/shipping-policy">Shipping & Delivery Policy</Link>
@@ -187,7 +191,7 @@ export default function RootLayout({ children }) {
                     <Link key={slug} href={`/vape-shop/${slug}`}>Vape Shop {area.name}</Link>
                   ) : null;
                 })}
-                <Link href="/vape-shop">All Gurugram Areas</Link>
+                <Link href="/vape-shop">All Ahmedabad Areas</Link>
               </div>
 
               <div className="footer-col">
@@ -199,7 +203,7 @@ export default function RootLayout({ children }) {
             </div>
 
             <div className="footer-bottom container">
-              <p>&copy; {new Date().getFullYear()} Vape Shop Gurugram. All rights reserved.</p>
+              <p>&copy; {new Date().getFullYear()} Vape Shop Ahmedabad. All rights reserved.</p>
               <div className="footer-badges">
                 <span className="badge-item">
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2">
@@ -224,7 +228,7 @@ export default function RootLayout({ children }) {
             </div>
           </footer>
 
-        <a href="https://wa.me/917082956915" className="whatsapp-float" target="_blank" rel="noreferrer" aria-label="Chat on WhatsApp">
+        <a href="https://wa.me/919664366017" className="whatsapp-float" target="_blank" rel="noreferrer" aria-label="Chat on WhatsApp">
           <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor">
             <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/>
           </svg>

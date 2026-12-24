@@ -165,7 +165,7 @@ export default async function BlogPostPage({ params }) {
                     <Link href={`/vape-shop/${loc.slug}`}>Vape Shop {loc.name}</Link>
                   </li>
                 ))}
-                <li><Link href="/vape-shop">All Gurugram Areas</Link></li>
+                <li><Link href="/vape-shop">All Ahmedabad Areas</Link></li>
               </ul>
             </div>
           )}
@@ -239,7 +239,7 @@ export default async function BlogPostPage({ params }) {
       <section className="ab-container ab-cta-wrap">
         <div className="ab-cta">
           <h2>Ready to Order?</h2>
-          <p>Message us on WhatsApp with the product or flavour from this guide, and your address in Gurugram. We will confirm availability and delivery time.</p>
+          <p>Message us on WhatsApp with the product or flavour from this guide, and your address in Ahmedabad. We will confirm availability and delivery time.</p>
           <div className="ab-btn-row ab-btn-row-center">
             <a href={waLink(`Hi, I want to order after reading "${post.title}".`)} target="_blank" rel="noreferrer" className="ab-btn ab-btn-wa">
               Order on WhatsApp

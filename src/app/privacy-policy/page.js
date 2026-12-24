@@ -2,8 +2,8 @@ import Link from 'next/link';
 import { SITE, SEO_ROBOTS, canonical, waLink } from '../../data/site';
 
 export const metadata = {
-  title: { absolute: 'Privacy Policy | Vape Shop Gurugram' },
-  description: 'How Vape Shop Gurugram collects, uses and protects your information when you order on WhatsApp or browse our website.',
+  title: { absolute: 'Privacy Policy | Vape Shop Ahmedabad' },
+  description: 'How Vape Shop Ahmedabad collects, uses and protects your information when you order on WhatsApp or browse our website.',
   alternates: canonical('/privacy-policy'),
   robots: SEO_ROBOTS,
 };

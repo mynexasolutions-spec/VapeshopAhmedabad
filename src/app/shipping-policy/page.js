@@ -2,8 +2,8 @@ import Link from 'next/link';
 import { SITE, SEO_ROBOTS, canonical, waLink } from '../../data/site';
 
 export const metadata = {
-  title: { absolute: 'Shipping & Delivery Policy | Vape Shop Gurugram' },
-  description: 'Delivery areas, timelines and packaging details for Vape Shop Gurugram — 30-40 minute express delivery across Gurugram (Gurgaon).',
+  title: { absolute: 'Shipping & Delivery Policy | Vape Shop Ahmedabad' },
+  description: 'Delivery areas, timelines and packaging details for Vape Shop Ahmedabad — 30-40 minute express delivery across Ahmedabad (Amdavad), Gujarat.',
   alternates: canonical('/shipping-policy'),
   robots: SEO_ROBOTS,
 };
@@ -29,16 +29,16 @@ export default function ShippingPolicyPage() {
         <div className="pd-panel loc-panel policy-panel">
           <h2>Delivery Area</h2>
           <p>
-            We deliver across {SITE.city} ({SITE.cityAlt}), Haryana — including Cyber City &amp; DLF, the Golf
-            Course Belt, Sohna Road &amp; South Gurugram, and Old &amp; New Gurugram. See our full{' '}
+            We deliver across {SITE.city} ({SITE.cityAlt}), Gujarat — including SG Highway &amp; West, Central &amp; CG
+            Road, New West &amp; Ring Road, and East Ahmedabad &amp; Gandhinagar. See our full{' '}
             <Link href="/vape-shop">Delivery Areas</Link> page for the complete list, or message us your pincode to
             confirm coverage.
           </p>
           <h2>Delivery Time</h2>
           <p>
-            Most orders in central Gurugram — Cyber City, Cyber Hub, Golf Course Road, MG Road and Sohna Road —
-            are delivered within 30-40 minutes of confirmation, subject to stock and traffic. Newer or outer
-            sectors may take longer; we will give you an honest estimate on WhatsApp before you confirm your order.
+            Most orders in central &amp; west Ahmedabad — SG Highway, Bodakdev, Sindhu Bhavan Road, Prahlad Nagar,
+            Satellite and CG Road — are delivered within 30-40 minutes of confirmation, subject to stock and traffic.
+            Outer areas may take longer; we will give you an honest estimate on WhatsApp before you confirm your order.
           </p>
           <h2>Order Confirmation Before Dispatch</h2>
           <p>
@@ -52,12 +52,12 @@ export default function ShippingPolicyPage() {
           </p>
           <h2>Delivery to a Third Party</h2>
           <p>
-            You can arrange delivery to someone else&apos;s address in Gurugram — just share the recipient&apos;s
+            You can arrange delivery to someone else&apos;s address in Ahmedabad — just share the recipient&apos;s
             address and any delivery instructions clearly when you place the order.
           </p>
-          <h2>Orders Outside Gurugram</h2>
+          <h2>Orders Outside Ahmedabad</h2>
           <p>
-            Our express delivery is focused on Gurugram. If you are ordering from outside the city, message us and
+            Our express delivery is focused on Ahmedabad. If you are ordering from outside the city, message us and
             we will let you know whether delivery to your location is possible and what timeline to expect.
           </p>
         </div>
@@ -66,9 +66,9 @@ export default function ShippingPolicyPage() {
       <section className="ab-container ab-cta-wrap">
         <div className="ab-cta">
           <h2>Check Delivery to Your Address</h2>
-          <p>Message us your area or pincode in Gurugram and we will confirm delivery time.</p>
+          <p>Message us your area or pincode in Ahmedabad and we will confirm delivery time.</p>
           <div className="ab-btn-row ab-btn-row-center">
-            <a href={waLink('Hi, can you confirm delivery to my area in Gurugram?')} target="_blank" rel="noreferrer" className="ab-btn ab-btn-wa">Ask on WhatsApp</a>
+            <a href={waLink('Hi, can you confirm delivery to my area in Ahmedabad?')} target="_blank" rel="noreferrer" className="ab-btn ab-btn-wa">Ask on WhatsApp</a>
             <Link href="/vape-shop" className="ab-btn ab-btn-primary">See Delivery Areas</Link>
           </div>
         </div>

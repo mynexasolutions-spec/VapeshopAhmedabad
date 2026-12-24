@@ -32,7 +32,7 @@ export default function sitemap() {
     priority: 0.7,
   }));
 
-  // Gurugram area landing pages
+  // Ahmedabad area landing pages
   const locationRoutes = locations.map((l) => ({
     url: `${baseUrl}/vape-shop/${l.slug}`,
     lastModified: now,
@@ -40,7 +40,7 @@ export default function sitemap() {
     priority: 0.8,
   }));
 
-  // Keyword landing pages (vape shop gurgaon, online vape delivery, faridabad, noida, delhi ncr...)
+  // Keyword landing pages (vape shop ahmedabad, online vape delivery, gandhinagar, vadodara, gujarat...)
   const landingRoutes = landings.map((l) => ({
     url: `${baseUrl}/${l.slug}`,
     lastModified: now,

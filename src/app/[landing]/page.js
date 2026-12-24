@@ -125,7 +125,7 @@ export default async function LandingPage({ params }) {
         <section className="ab-container ab-section">
           <div className="ab-section-head">
             <span className="ab-kicker">Price Range</span>
-            <h2 className="ab-h2">Vape Price List in Gurgaon</h2>
+            <h2 className="ab-h2">Vape Price List in Ahmedabad</h2>
           </div>
           <div className="pd-panel loc-panel" style={{ overflowX: 'auto' }}>
             <table style={{ width: '100%', borderCollapse: 'collapse' }}>
@@ -211,7 +211,7 @@ export default async function LandingPage({ params }) {
             </li>
           ))}
           <li>
-            <Link href="/vape-shop">All Gurugram Areas</Link>
+            <Link href="/vape-shop">All Ahmedabad Areas</Link>
           </li>
         </ul>
       </section>

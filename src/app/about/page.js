@@ -4,7 +4,7 @@ import { canonical } from '../../data/site';
 
 export const metadata = {
   title: { absolute: "About Us | Our Story & QR Authenticity Promise" },
-  description: "Learn how Vape Shop Gurugram verifies 100% genuine Elf Bar, AAOK, IGET & VOOPOO devices with QR checks, discreet local packaging & 24/7 WhatsApp support.",
+  description: "Learn how Vape Shop Ahmedabad verifies 100% genuine Elf Bar, AAOK, IGET & VOOPOO devices with QR checks, discreet local packaging & 24/7 WhatsApp support.",
   alternates: canonical('/about'),
 };
 
@@ -13,14 +13,14 @@ const WA_PATH = "M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.
 const stats = [
   { value: '100%', label: 'Authentic Guarantee', sub: 'Original QR Code Verified' },
   { value: '24/7', label: 'WhatsApp Support', sub: 'Instant Local Ordering' },
-  { value: 'Express', label: 'Local Delivery', sub: 'Across All Gurugram' },
+  { value: 'Express', label: 'Local Delivery', sub: 'Across All Ahmedabad' },
   { value: '90,000', label: 'Max Puff Capacity', sub: 'AAOK Ultra High-Puff Disposables' },
 ];
 
 const features = [
   {
     title: 'Rapid Local Delivery',
-    text: 'Enjoy express local delivery straight to your doorstep across Gurugram. Fast, reliable, and packaged with ultimate privacy.',
+    text: 'Enjoy express local delivery straight to your doorstep across Ahmedabad. Fast, reliable, and packaged with ultimate privacy.',
     icon: <path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z" />,
   },
   {
@@ -38,7 +38,7 @@ const features = [
 const steps = [
   { n: '01', title: 'Pick Your Product', text: 'Browse Elf Bar, AAOK, IGET disposables and VOOPOO & Uwell kits.' },
   { n: '02', title: 'Tap Buy on WhatsApp', text: 'Your order message with the product details is ready in one tap.' },
-  { n: '03', title: 'Confirm & Receive', text: 'Our team confirms availability and delivers to your door in Gurugram.' },
+  { n: '03', title: 'Confirm & Receive', text: 'Our team confirms availability and delivers to your door in Ahmedabad.' },
 ];
 
 const brands = [
@@ -57,23 +57,23 @@ export default function AboutPage() {
         <div className="ab-hero-glow" aria-hidden="true"></div>
         <div className="ab-container ab-hero-grid">
           <div className="ab-hero-text">
-            <span className="ab-pill">Gurugram&apos;s #1 Premium Vape Hub</span>
+            <span className="ab-pill">Ahmedabad&apos;s #1 Premium Vape Hub</span>
             <h1 className="ab-title">
-              Redefining the Vaping Experience <span>in Gurugram</span>
+              Redefining the Vaping Experience <span>in Ahmedabad</span>
             </h1>
             <p className="ab-lead">
               Your trusted local destination for 100% authentic disposable vapes, vape kits and pods&mdash;delivered to your doorstep with express speed.
             </p>
             <div className="ab-btn-row">
               <Link href="/shop" className="ab-btn ab-btn-primary">Explore All Vapes</Link>
-              <a href="https://wa.me/917082956915" target="_blank" rel="noreferrer" className="ab-btn ab-btn-wa">
+              <a href="https://wa.me/919664366017" target="_blank" rel="noreferrer" className="ab-btn ab-btn-wa">
                 <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d={WA_PATH} /></svg>
                 Order on WhatsApp
               </a>
             </div>
           </div>
           <div className="ab-hero-visual">
-            <Image src="/assets/hero-products.webp" alt="Elf Bar, VOOPOO Drag and Argus vapes available at Vape Shop Gurugram" width={1100} height={866} sizes="(max-width: 900px) 100vw, 50vw" priority />
+            <Image src="/assets/hero-products.webp" alt="Elf Bar, VOOPOO Drag and Argus vapes available at Vape Shop Ahmedabad" width={1100} height={866} sizes="(max-width: 900px) 100vw, 50vw" priority />
           </div>
         </div>
       </section>
@@ -97,9 +97,9 @@ export default function AboutPage() {
         </div>
         <div className="ab-story-text">
           <span className="ab-kicker">Our Story</span>
-          <h2 className="ab-h2">Welcome to Vape Shop Gurugram</h2>
+          <h2 className="ab-h2">Welcome to Vape Shop Ahmedabad</h2>
           <p>
-            At <strong>Vape Shop Gurugram</strong>, we are committed to revolutionizing how Gurugram vapes. From the office towers of Cyber City and the buzz of Cyber Hub to the societies on Golf Course Road and Sohna Road, we bring you the world&rsquo;s most acclaimed disposable vape devices, vape kits and pods without the hassle of long waits or doubtful quality.
+            At <strong>Vape Shop Ahmedabad</strong>, we are committed to revolutionizing how Ahmedabad vapes. From the corporate hubs of SG Highway and Bodakdev to Prahlad Nagar, Satellite, CG Road and Bopal, we bring you the world&rsquo;s most acclaimed disposable vape devices, vape kits and pods without the hassle of long waits or doubtful quality.
           </p>
           <p>
             We handpick every product in our lineup&mdash;from high-puff <strong>Elf Bar</strong> models and ultra high-puff <strong>AAOK</strong> disposables to <strong>VOOPOO</strong> and <strong>Uwell</strong> vape kits&mdash;ensuring maximum flavour, genuine quality, and complete vaping satisfaction.
@@ -111,7 +111,7 @@ export default function AboutPage() {
       <section className="ab-container ab-section">
         <div className="ab-section-head">
           <span className="ab-kicker">Why Choose Us</span>
-          <h2 className="ab-h2">Built for Gurugram Vapers</h2>
+          <h2 className="ab-h2">Built for Ahmedabad Vapers</h2>
         </div>
         <div className="ab-features">
           {features.map((f, i) => (
@@ -171,11 +171,11 @@ export default function AboutPage() {
         <div className="ab-cta">
           <h2>Ready to Elevate Your Vaping?</h2>
           <p>
-            Browse our full catalog of Elf Bar, AAOK and IGET disposables, VOOPOO and Uwell vape kits, pods and coils with instant WhatsApp ordering and express delivery across Gurugram.
+            Browse our full catalog of Elf Bar, AAOK and IGET disposables, VOOPOO and Uwell vape kits, pods and coils with instant WhatsApp ordering and express delivery across Ahmedabad.
           </p>
           <div className="ab-btn-row ab-btn-row-center">
-            <Link href="/shop" className="ab-btn ab-btn-primary">Explore All Vapes in Gurugram</Link>
-            <a href="https://wa.me/917082956915" target="_blank" rel="noreferrer" className="ab-btn ab-btn-wa">
+            <Link href="/shop" className="ab-btn ab-btn-primary">Explore All Vapes in Ahmedabad</Link>
+            <a href="https://wa.me/919664366017" target="_blank" rel="noreferrer" className="ab-btn ab-btn-wa">
               <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d={WA_PATH} /></svg>
               Order on WhatsApp
             </a>

@@ -1,19 +1,20 @@
 import Link from 'next/link';
 import ProductCard from '../ProductCard';
+import Hero3DVisual from '../Hero3DVisual';
 import { products } from '../../data/products';
 import { SITE, SEO_INDEXABLE, OG_IMAGE, abs, canonical, shareImages, waLink, toJsonLd } from '../../data/site';
 import { PinIcon } from '../Icons';
 
 export const metadata = {
-  title: { absolute: 'Vape Flavours in Gurugram | Fruity, Ice, Dessert & Dual-Flavour Vapes' },
-  description: 'Browse disposable vape flavours available in Gurugram (Gurgaon) by profile — fruity, ice & menthol, dessert and dual-flavour devices from Elf Bar, AAOK and IGET.',
+  title: { absolute: 'Vape Flavours in Ahmedabad | Fruity, Ice, Dessert & Dual-Flavour Vapes' },
+  description: 'Browse disposable vape flavours available in Ahmedabad (Gujarat) by profile — fruity, ice & menthol, dessert and dual-flavour devices from Elf Bar, AAOK and IGET.',
   alternates: canonical('/flavours'),
   openGraph: {
     type: 'website',
     locale: 'en_IN',
     siteName: SITE.name,
-    title: 'Vape Flavours in Gurugram | Fruity, Ice, Dessert & Dual-Flavour Vapes',
-    description: 'Browse vape flavours by profile — fruity, ice & menthol, dessert and dual-flavour devices, delivered across Gurugram.',
+    title: 'Vape Flavours in Ahmedabad | Fruity, Ice, Dessert & Dual-Flavour Vapes',
+    description: 'Browse vape flavours by profile — fruity, ice & menthol, dessert and dual-flavour devices, delivered across Ahmedabad.',
     url: abs('/flavours'),
     images: shareImages([OG_IMAGE]),
   },
@@ -25,13 +26,13 @@ const FLAVOUR_GROUPS = [
   {
     key: 'fruity',
     title: 'Fruity Flavours',
-    blurb: 'Straightforward, sweet fruit profiles — the most popular category across Gurugram.',
+    blurb: 'Straightforward, sweet fruit profiles — the most popular category across Ahmedabad.',
     slugs: [
-      'elf-bar-ep8000-double-mango-vape-shop-gurugram',
-      'elf-bar-ep8000-peach-berry-vape-shop-gurugram',
-      'elf-bar-ep8000-kiwi-passion-fruit-guava-vape-shop-gurugram',
-      'elf-bar-raya-d3-pro-grape-bubblegum-vape-shop-gurugram',
-      'aaok-abac-80000-watermelon-bubble-gum-vape-shop-gurugram',
+      'elf-bar-ep8000-double-mango-vape-shop-ahmedabad',
+      'elf-bar-ep8000-peach-berry-vape-shop-ahmedabad',
+      'elf-bar-ep8000-kiwi-passion-fruit-guava-vape-shop-ahmedabad',
+      'elf-bar-raya-d3-pro-grape-bubblegum-vape-shop-ahmedabad',
+      'aaok-abac-80000-watermelon-bubble-gum-vape-shop-ahmedabad',
     ],
   },
   {
@@ -39,12 +40,12 @@ const FLAVOUR_GROUPS = [
     title: 'Ice & Menthol Flavours',
     blurb: 'Cooling, refreshing flavours — pure menthol or fruit blended with an icy finish.',
     slugs: [
-      'elf-bar-te6000-cool-mint-vape-shop-gurugram',
-      'elf-bar-ice-king-pro-watermelon-ice-vape-shop-gurugram',
-      'elf-bar-ice-king-pro-grape-ice-vape-shop-gurugram',
-      'elf-bar-raya-d3-pro-miami-mint-vape-shop-gurugram',
-      'aaok-90000-blue-razz-ice-vape-shop-gurugram',
-      'aaok-15000-cool-mint-vape-shop-gurugram',
+      'elf-bar-te6000-cool-mint-vape-shop-ahmedabad',
+      'elf-bar-ice-king-pro-watermelon-ice-vape-shop-ahmedabad',
+      'elf-bar-ice-king-pro-grape-ice-vape-shop-ahmedabad',
+      'elf-bar-raya-d3-pro-miami-mint-vape-shop-ahmedabad',
+      'aaok-90000-blue-razz-ice-vape-shop-ahmedabad',
+      'aaok-15000-cool-mint-vape-shop-ahmedabad',
     ],
   },
   {
@@ -52,17 +53,17 @@ const FLAVOUR_GROUPS = [
     title: 'Dessert & Unconventional Flavours',
     blurb: 'Richer, smoother profiles for vapers who want something other than fruit or menthol.',
     slugs: [
-      'aaok-90000-cheese-cake-vape-shop-gurugram',
-      'elf-bar-te6000-vanilla-custard-vape-shop-gurugram',
-      'elf-bar-te6000-durian-king-vape-shop-gurugram',
-      'elf-bar-raya-d1-cola-vape-shop-gurugram',
+      'aaok-90000-cheese-cake-vape-shop-ahmedabad',
+      'elf-bar-te6000-vanilla-custard-vape-shop-ahmedabad',
+      'elf-bar-te6000-durian-king-vape-shop-ahmedabad',
+      'elf-bar-raya-d1-cola-vape-shop-ahmedabad',
     ],
   },
   {
     key: 'dual',
     title: 'Dual-Flavour Devices',
     blurb: 'Two flavours in one rechargeable device, switchable on demand.',
-    slugs: ['iget-move-b50000-grape-ice-and-blackcurrant-vape-shop-gurugram'],
+    slugs: ['iget-move-b50000-grape-ice-and-blackcurrant-vape-shop-ahmedabad'],
   },
 ];
 
@@ -70,7 +71,7 @@ export default function FlavoursPage() {
   const itemListLd = {
     '@context': 'https://schema.org',
     '@type': 'ItemList',
-    name: 'Vape flavours available in Gurugram',
+    name: 'Vape flavours available in Ahmedabad',
     itemListElement: FLAVOUR_GROUPS.flatMap((g) => g.slugs)
       .map(bySlug)
       .filter(Boolean)
@@ -83,27 +84,37 @@ export default function FlavoursPage() {
 
       <section className="ab-hero loc-hero">
         <div className="ab-hero-glow" aria-hidden="true"></div>
-        <div className="ab-container">
-          <nav className="pd-breadcrumb" aria-label="Breadcrumb">
-            <Link href="/">Home</Link>
-            <span>/</span>
-            <span className="current">Flavours</span>
-          </nav>
-          <span className="ab-pill"><PinIcon />Gurugram &amp; Gurgaon</span>
-          <h1 className="ab-title">
-            Vape Flavours <span>in Gurugram</span>
-          </h1>
-          <p className="ab-lead">
-            Every flavour we deliver across Gurugram, grouped by profile — fruity, ice &amp; menthol, dessert and
-            dual-flavour devices. Not sure what to pick? Our{' '}
-            <Link href="/blog/best-vape-flavours-gurugram-2026">flavour guide on the blog</Link> breaks it down further.
-          </p>
-          <div className="ab-btn-row">
-            <a href={waLink('Hi, I want help choosing a vape flavour.')} target="_blank" rel="noreferrer" className="ab-btn ab-btn-wa">
-              Ask on WhatsApp
-            </a>
-            <Link href="/shop" className="ab-btn ab-btn-primary">Shop All Vapes</Link>
+        <div className="ab-container ab-hero-grid">
+          <div className="ab-hero-text">
+            <nav className="pd-breadcrumb" aria-label="Breadcrumb">
+              <Link href="/">Home</Link>
+              <span>/</span>
+              <span className="current">Flavours</span>
+            </nav>
+            <span className="ab-pill"><PinIcon />Ahmedabad &amp; Gujarat</span>
+            <h1 className="ab-title">
+              Vape Flavours <span>in Ahmedabad</span>
+            </h1>
+            <p className="ab-lead">
+              Every flavour we deliver across Ahmedabad, grouped by profile — fruity, ice &amp; menthol, dessert and
+              dual-flavour devices. Not sure what to pick? Our{' '}
+              <Link href="/blog/best-vape-flavours-ahmedabad-2026">flavour guide on the blog</Link> breaks it down further.
+            </p>
+            <div className="ab-btn-row">
+              <a href={waLink('Hi, I want help choosing a vape flavour.')} target="_blank" rel="noreferrer" className="ab-btn ab-btn-wa">
+                Ask on WhatsApp
+              </a>
+              <Link href="/shop" className="ab-btn ab-btn-primary">Shop All Vapes</Link>
+            </div>
           </div>
+          <Hero3DVisual
+            src="/assets/flavours-hero.png"
+            alt="OXBAR TR+ Fusion berry grape ice vape flavour showcase"
+            width={1242}
+            height={1266}
+            sizes="(max-width: 900px) 85vw, 430px"
+            className="flavours-hero-visual"
+          />
         </div>
       </section>
 
@@ -136,8 +147,8 @@ export default function FlavoursPage() {
           </p>
           <p>
             Want more detail first? Read our <Link href="/blog/fruity-menthol-dessert-vape-flavour-guide">flavour
-            profile guide</Link> or the <Link href="/blog/best-vape-flavours-gurugram-2026">best flavours in
-            Gurugram (2026)</Link> post on the blog.
+            profile guide</Link> or the <Link href="/blog/best-vape-flavours-ahmedabad-2026">best flavours in
+            Ahmedabad (2026)</Link> post on the blog.
           </p>
         </div>
       </section>

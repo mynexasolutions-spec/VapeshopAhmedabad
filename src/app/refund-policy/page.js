@@ -2,8 +2,8 @@ import Link from 'next/link';
 import { SITE, SEO_ROBOTS, canonical, waLink } from '../../data/site';
 
 export const metadata = {
-  title: { absolute: 'Refund & Return Policy | Vape Shop Gurugram' },
-  description: 'Our refund and return policy for disposable vapes, vape kits and accessories ordered from Vape Shop Gurugram.',
+  title: { absolute: 'Refund & Return Policy | Vape Shop Ahmedabad' },
+  description: 'Our refund and return policy for disposable vapes, vape kits and accessories ordered from Vape Shop Ahmedabad.',
   alternates: canonical('/refund-policy'),
   robots: SEO_ROBOTS,
 };

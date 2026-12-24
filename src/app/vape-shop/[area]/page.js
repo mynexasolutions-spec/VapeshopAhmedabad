@@ -15,9 +15,9 @@ export function generateStaticParams() {
 
 function pageTitle(loc) {
   const options = [
-    `Vape Shop ${loc.name}, Gurugram | 30-40 Min Delivery`,
+    `Vape Shop ${loc.name}, Ahmedabad | 30-40 Min Delivery`,
     `Vape Shop ${loc.name} | 30-40 Min Vape Delivery (COD)`,
-    `Vape Shop ${loc.name}, Gurugram | Vape Delivery`,
+    `Vape Shop ${loc.name}, Ahmedabad | Vape Delivery`,
   ];
   return options.find((t) => t.length <= 60) || options[options.length - 1];
 }
@@ -32,7 +32,7 @@ export async function generateMetadata({ params }) {
   if (!loc) return {};
 
   const nearbyNames = nearbyOf(loc).slice(0, 3).map((n) => n.name).join(', ');
-  const description = `Looking for a vape shop in ${loc.name}, Gurugram? Order Elf Bar, AAOK, IGET disposables & VOOPOO kits on WhatsApp with fast delivery to ${loc.name}, ${nearbyNames}. 100% authentic, COD.`;
+  const description = `Looking for a vape shop in ${loc.name}, Ahmedabad? Order Elf Bar, AAOK, IGET disposables & VOOPOO kits on WhatsApp with fast delivery to ${loc.name}, ${nearbyNames}. 100% authentic, COD.`;
   const url = `/vape-shop/${loc.slug}`;
 
   return {
@@ -44,14 +44,14 @@ export async function generateMetadata({ params }) {
       type: 'website',
       locale: 'en_IN',
       siteName: SITE.name,
-      title: `Vape Shop in ${loc.name}, Gurugram | ${SITE.name}`,
+      title: `Vape Shop in ${loc.name}, Ahmedabad | ${SITE.name}`,
       description,
       url: abs(url),
       images: shareImages([OG_IMAGE]),
     },
     twitter: {
       card: 'summary_large_image',
-      title: `Vape Shop in ${loc.name}, Gurugram | ${SITE.name}`,
+      title: `Vape Shop in ${loc.name}, Ahmedabad | ${SITE.name}`,
       description,
       images: shareImages([OG_IMAGE.url]),
     },
@@ -70,12 +70,12 @@ export default async function AreaPage({ params }) {
   const offset = (index * 3) % products.length;
   const featured = [...products.slice(offset), ...products.slice(0, offset)].slice(0, 8);
 
-  const orderText = `Hi, I want to order a vape. Delivery location: ${loc.name}, Gurugram.`;
+  const orderText = `Hi, I want to order a vape. Delivery location: ${loc.name}, Ahmedabad.`;
   const searches = locationKeywords(loc).slice(0, 8);
 
   const faqs = [
     {
-      q: `Do you deliver vapes in ${loc.name}, Gurugram?`,
+      q: `Do you deliver vapes in ${loc.name}, Ahmedabad?`,
       a: `Yes. We deliver across ${loc.name} (${loc.pincode}) and nearby areas like ${nearby.slice(0, 3).map((n) => n.name).join(', ')}. Send us your location on WhatsApp and we will confirm the delivery time.`,
     },
     {
@@ -84,7 +84,7 @@ export default async function AreaPage({ params }) {
     },
     {
       q: 'Is cash on delivery or UPI payment available?',
-      a: `Yes, you can pay by cash on delivery or UPI for orders in ${loc.name} and the rest of Gurugram.`,
+      a: `Yes, you can pay by cash on delivery or UPI for orders in ${loc.name} and the rest of Ahmedabad.`,
     },
     {
       q: 'Are your vapes original?',
@@ -120,8 +120,8 @@ export default async function AreaPage({ params }) {
       addressCountry: SITE.address.country,
     },
     areaServed: [
-      { '@type': 'Place', name: `${loc.name}, Gurugram, Haryana ${loc.pincode}` },
-      ...nearby.map((n) => ({ '@type': 'Place', name: `${n.name}, Gurugram, Haryana` })),
+      { '@type': 'Place', name: `${loc.name}, Ahmedabad, Gujarat ${loc.pincode}` },
+      ...nearby.map((n) => ({ '@type': 'Place', name: `${n.name}, Ahmedabad, Gujarat` })),
     ],
   };
 
@@ -152,7 +152,7 @@ export default async function AreaPage({ params }) {
             <span>/</span>
             <span className="current">{loc.name}</span>
           </nav>
-          <span className="ab-pill"><PinIcon />{loc.name}, Gurugram &bull; {loc.pincode}</span>
+          <span className="ab-pill"><PinIcon />{loc.name}, Ahmedabad &bull; {loc.pincode}</span>
           <h1 className="ab-title">
             Vape Shop in <span>{loc.name}</span>
           </h1>
@@ -192,7 +192,7 @@ export default async function AreaPage({ params }) {
         <div className="pd-panel loc-panel">
           <h2>Vape Store {loc.name} – Disposable Vapes, Pods &amp; Vape Kits</h2>
           <p>
-            {SITE.name} delivers to {loc.name} and the rest of Gurugram. Whether you are at work near{' '}
+            {SITE.name} delivers to {loc.name} and the rest of Ahmedabad. Whether you are at work near{' '}
             {loc.landmarks[0]} or at home close to {loc.landmarks[1]}, you can order Elf Bar disposables (TE6000,
             EP8000, FS18000, Raya D3 Pro, Ice King Pro), ultra high-puff AAOK devices up to 90,000 puffs, the IGET
             MOVE B50000, VOOPOO Drag and Argus kits, Uwell Caliburn pods, coils and TEREA sticks.
@@ -267,7 +267,7 @@ export default async function AreaPage({ params }) {
             </li>
           ))}
           <li>
-            <Link href="/vape-shop">All Gurugram Areas</Link>
+            <Link href="/vape-shop">All Ahmedabad Areas</Link>
           </li>
         </ul>
       </section>
@@ -276,7 +276,7 @@ export default async function AreaPage({ params }) {
       <section className="ab-container ab-cta-wrap">
         <div className="ab-cta">
           <h2>Order Your Vape in {loc.name}</h2>
-          <p>Message us on WhatsApp with your product and address in {loc.name}, Gurugram. We will confirm availability and delivery time.</p>
+          <p>Message us on WhatsApp with your product and address in {loc.name}, Ahmedabad. We will confirm availability and delivery time.</p>
           <div className="ab-btn-row ab-btn-row-center">
             <a href={waLink(orderText)} target="_blank" rel="noreferrer" className="ab-btn ab-btn-wa">
               Order on WhatsApp

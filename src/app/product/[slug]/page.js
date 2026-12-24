@@ -33,10 +33,10 @@ function fitTitle(product) {
   const label = /vape|kit|pod|coil|stick|cartridge/i.test(name) ? name : `${name} Vape`;
   const priceTag = shortRupeePrice(product.price);
   const options = [
-    ...(priceTag ? [`${label} (${priceTag}) | Buy in Gurgaon`, `${label} | ${priceTag} Gurgaon`] : []),
-    `${label} | Buy Online in Gurgaon`,
-    `${label} | Vape Shop Gurugram`,
-    `${label} Gurgaon`,
+    ...(priceTag ? [`${label} (${priceTag}) | Buy in Ahmedabad`, `${label} | ${priceTag} Ahmedabad`] : []),
+    `${label} | Buy Online in Ahmedabad`,
+    `${label} | Vape Shop Ahmedabad`,
+    `${label} Ahmedabad`,
     name,
   ];
   return options.find((t) => t.length <= 60) || name;
@@ -45,9 +45,9 @@ function fitTitle(product) {
 // Meta description with the price, so searches like "elf bar ep8000 price" match. Kept under ~155 characters.
 function fitDescription(product) {
   const options = [
-    `${product.title} price in Gurgaon: ${product.price}. 100% original, 30-40 min delivery, COD & UPI. Order on WhatsApp.`,
-    `${product.title} price in Gurgaon: ${product.price}. Original, fast delivery, COD & UPI. Order on WhatsApp.`,
-    `${product.title}: ${product.price}. Original, fast delivery in Gurgaon. Order on WhatsApp.`,
+    `${product.title} price in Ahmedabad: ${product.price}. 100% original, 30-40 min delivery, COD & UPI. Order on WhatsApp.`,
+    `${product.title} price in Ahmedabad: ${product.price}. Original, fast delivery, COD & UPI. Order on WhatsApp.`,
+    `${product.title}: ${product.price}. Original, fast delivery in Ahmedabad. Order on WhatsApp.`,
   ];
   return options.find((d) => d.length <= 155) || options[options.length - 1];
 }
@@ -58,7 +58,7 @@ export async function generateMetadata({ params }) {
 
   if (!product) {
     return {
-      title: { absolute: "Product Not Found | Vape Shop Gurugram" },
+      title: { absolute: "Product Not Found | Vape Shop Ahmedabad" },
     };
   }
 
@@ -101,7 +101,7 @@ export default async function ProductPage({ params }) {
     "@type": "Product",
     "name": product.title,
     "image": abs(imagePath) || imagePath,
-    "description": product.description || `Buy ${product.title} in Gurugram. Fast delivery, 100% authentic products.`,
+    "description": product.description || `Buy ${product.title} in Ahmedabad. Fast delivery, 100% authentic products.`,
     "brand": {
       "@type": "Brand",
       "name": product.category ? product.category.replace(" VAPE", "") : "Vape"
@@ -135,7 +135,7 @@ export default async function ProductPage({ params }) {
   ].slice(0, 4);
 
   const trust = [
-    { title: 'Express Delivery', text: 'Across Gurugram', icon: <><rect x="1" y="3" width="15" height="13" /><polygon points="16 8 20 8 23 11 23 16 16 16 16 8" /><circle cx="5.5" cy="18.5" r="2.5" /><circle cx="18.5" cy="18.5" r="2.5" /></> },
+    { title: 'Express Delivery', text: 'Across Ahmedabad', icon: <><rect x="1" y="3" width="15" height="13" /><polygon points="16 8 20 8 23 11 23 16 16 16 16 8" /><circle cx="5.5" cy="18.5" r="2.5" /><circle cx="18.5" cy="18.5" r="2.5" /></> },
     { title: '100% Authentic', text: 'Genuine products', icon: <><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" /><path d="m9 12 2 2 4-4" /></> },
     { title: 'COD & UPI Payment', text: 'Pay at your door or by UPI', icon: <><rect x="2" y="6" width="20" height="12" rx="2" /><circle cx="12" cy="12" r="2.5" /><path d="M6 12h.01M18 12h.01" /></> },
     { title: 'WhatsApp Support', text: '24/7 ordering help', icon: <path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.5 8.5 0 1 1 21 11.5z" /> },
@@ -189,7 +189,7 @@ export default async function ProductPage({ params }) {
                 <span className="pd-price-label">Price</span>
                 <span className="pd-price">{product.price}</span>
               </div>
-              <span className="pd-ready">Ready to ship in Gurugram</span>
+              <span className="pd-ready">Ready to ship in Ahmedabad</span>
             </div>
 
             <ProductActions product={product} />
@@ -261,7 +261,7 @@ export default async function ProductPage({ params }) {
           </details>
           <details className="pd-policy">
             <summary>Shipping Policy <span aria-hidden="true">+</span></summary>
-            <p>We offer 30-40 min express delivery across Gurugram, subject to your location and availability. Orders to other cities are processed within 24 hours.</p>
+            <p>We offer 30-40 min express delivery across Ahmedabad, subject to your location and availability. Orders to other cities are processed within 24 hours.</p>
           </details>
           <details className="pd-policy">
             <summary>Privacy Policy <span aria-hidden="true">+</span></summary>

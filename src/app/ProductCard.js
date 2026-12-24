@@ -20,7 +20,7 @@ function getPuffs(product) {
 export default function ProductCard({ product }) {
   const imageSrc = product.image.startsWith('/') ? product.image : '/' + product.image;
   const puffs = getPuffs(product);
-  const message = `*NEW ORDER - Vape Shop Gurugram*\n----------------------------------------\n*Product:* ${product.title}\n*Price:* ${product.price}\n----------------------------------------\n\nPlease confirm availability and delivery details. Thank you!`;
+  const message = `*NEW ORDER - Vape Shop Ahmedabad*\n----------------------------------------\n*Product:* ${product.title}\n*Price:* ${product.price}\n----------------------------------------\n\nPlease confirm availability and delivery details. Thank you!`;
 
   return (
     <div className="product-card shop-card">
@@ -38,7 +38,7 @@ export default function ProductCard({ product }) {
       </Link>
       <div className="shop-card-actions">
         <a
-          href={`https://wa.me/917082956915?text=${encodeURIComponent(message)}`}
+          href={`https://wa.me/919664366017?text=${encodeURIComponent(message)}`}
           target="_blank"
           rel="noreferrer"
           className="whatsapp-buy-btn"

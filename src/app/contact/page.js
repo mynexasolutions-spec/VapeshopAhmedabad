@@ -1,10 +1,11 @@
 import Link from 'next/link';
+import Image from 'next/image';
 import { SITE, SEO_INDEXABLE, abs, canonical, toJsonLd, waLink } from '../../data/site';
 import { PinIcon } from '../Icons';
 
 export const metadata = {
-  title: { absolute: 'Contact Us | Vape Shop Gurugram – WhatsApp Order & Delivery Help' },
-  description: 'Contact Vape Shop Gurugram for orders, delivery questions or support. WhatsApp +91 7082956915, 24/7. Serving Cyber City, Golf Course Road, Sohna Road and all of Gurugram (Gurgaon).',
+  title: { absolute: 'Contact Us | Vape Shop Ahmedabad – WhatsApp Order & Delivery Help' },
+  description: 'Contact Vape Shop Ahmedabad for orders, delivery questions or support. WhatsApp +91 96643 66017, 24/7. Serving SG Highway, Bodakdev, Prahlad Nagar, Satellite, CG Road and all of Ahmedabad, Gujarat.',
   alternates: canonical('/contact'),
 };
 
@@ -16,7 +17,7 @@ const cards = [
   {
     title: 'WhatsApp Order & Support',
     text: 'Fastest way to reach us — available 24/7 for new orders, stock questions and delivery updates.',
-    action: { label: `Message ${SITE.phoneDisplay}`, href: waLink('Hi, I have a question for Vape Shop Gurugram.') },
+    action: { label: `Message ${SITE.phoneDisplay}`, href: waLink('Hi, I have a question for Vape Shop Ahmedabad.') },
     icon: <path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.5 8.5 0 1 1 21 11.5z" />,
   },
   {
@@ -27,7 +28,7 @@ const cards = [
   },
   {
     title: 'Delivery Area',
-    text: 'We deliver across Gurugram (Gurgaon) — Cyber City, Golf Course Road, Sohna Road and every sector in between.',
+    text: 'We deliver across Ahmedabad (Gujarat) — SG Highway, Bodakdev, Prahlad Nagar, Satellite, CG Road and every area in between.',
     action: { label: 'See All Delivery Areas', href: '/vape-shop' },
     icon: <><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></>,
   },
@@ -35,15 +36,15 @@ const cards = [
 
 export default function ContactPage() {
   const faqs = [
-    { q: 'What is the fastest way to contact Vape Shop Gurugram?', a: 'WhatsApp is the fastest option — message us anytime, 24/7, and our team will confirm stock, price and delivery time.' },
-    { q: 'What areas do you deliver to?', a: `We deliver across ${SITE.city} (${SITE.cityAlt}), including Cyber City, Cyber Hub, Golf Course Road, Sohna Road and every sector. See our full list on the Delivery Areas page.` },
-    { q: 'Can I visit a physical store?', a: 'We operate as a delivery-first vape store across Gurugram. Message us on WhatsApp and we can discuss your order and delivery options directly.' },
+    { q: 'What is the fastest way to contact Vape Shop Ahmedabad?', a: 'WhatsApp is the fastest option — message us anytime, 24/7, and our team will confirm stock, price and delivery time.' },
+    { q: 'What areas do you deliver to?', a: `We deliver across ${SITE.city} (${SITE.cityAlt}), including SG Highway, Bodakdev, Sindhu Bhavan Road, Prahlad Nagar, Satellite, CG Road and every area. See our full list on the Delivery Areas page.` },
+    { q: 'Can I visit a physical store?', a: 'We operate as a delivery-first vape store across Ahmedabad. Message us on WhatsApp and we can discuss your order and delivery options directly.' },
   ];
 
   const contactLd = {
     '@context': 'https://schema.org',
     '@type': 'ContactPage',
-    name: 'Contact Vape Shop Gurugram',
+    name: 'Contact Vape Shop Ahmedabad',
     url: abs('/contact'),
   };
 
@@ -53,25 +54,37 @@ export default function ContactPage() {
 
       <section className="ab-hero loc-hero">
         <div className="ab-hero-glow" aria-hidden="true"></div>
-        <div className="ab-container">
-          <nav className="pd-breadcrumb" aria-label="Breadcrumb">
-            <Link href="/">Home</Link>
-            <span>/</span>
-            <span className="current">Contact</span>
-          </nav>
-          <span className="ab-pill"><PinIcon />Gurugram (Gurgaon), Haryana</span>
-          <h1 className="ab-title">
-            Get In <span>Touch</span>
-          </h1>
-          <p className="ab-lead">
-            Questions about a flavour, an order, or delivery to your area in Gurugram? Reach us on WhatsApp for the
-            fastest response, 24/7.
-          </p>
-          <div className="ab-btn-row">
-            <a href={waLink('Hi, I want to get in touch with Vape Shop Gurugram.')} target="_blank" rel="noreferrer" className="ab-btn ab-btn-wa">
-              Order on WhatsApp
-            </a>
-            <Link href="/shop" className="ab-btn ab-btn-primary">Shop All Vapes</Link>
+        <div className="ab-container ab-hero-grid">
+          <div className="ab-hero-text">
+            <nav className="pd-breadcrumb" aria-label="Breadcrumb">
+              <Link href="/">Home</Link>
+              <span>/</span>
+              <span className="current">Contact</span>
+            </nav>
+            <span className="ab-pill"><PinIcon />SG Highway, Bodakdev, Ahmedabad</span>
+            <h1 className="ab-title">
+              Get In <span>Touch</span>
+            </h1>
+            <p className="ab-lead">
+              Questions about a flavour, an order, or delivery to your area in Ahmedabad? Reach us on WhatsApp for the
+              fastest response, 24/7.
+            </p>
+            <div className="ab-btn-row">
+              <a href={waLink('Hi, I want to get in touch with Vape Shop Ahmedabad.')} target="_blank" rel="noreferrer" className="ab-btn ab-btn-wa">
+                Order on WhatsApp
+              </a>
+              <Link href="/shop" className="ab-btn ab-btn-primary">Shop All Vapes</Link>
+            </div>
+          </div>
+          <div className="ab-hero-visual contact-hero-visual">
+            <Image
+              src="/assets/contact-hero.jpg"
+              alt="Neon cyan and purple disposable vape devices"
+              width={1254}
+              height={1254}
+              sizes="(max-width: 900px) 85vw, 420px"
+              priority
+            />
           </div>
         </div>
       </section>
@@ -135,7 +148,7 @@ export default function ContactPage() {
       <section className="ab-container ab-cta-wrap">
         <div className="ab-cta">
           <h2>Ready to Order?</h2>
-          <p>Message us your product, flavour and address in Gurugram — we will confirm availability and delivery time.</p>
+          <p>Message us your product, flavour and address in Ahmedabad — we will confirm availability and delivery time.</p>
           <div className="ab-btn-row ab-btn-row-center">
             <a href={waLink('Hi, I want to order a vape.')} target="_blank" rel="noreferrer" className="ab-btn ab-btn-wa">
               Order on WhatsApp

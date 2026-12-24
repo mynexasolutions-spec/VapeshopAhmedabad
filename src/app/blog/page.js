@@ -5,15 +5,15 @@ import { SITE, SEO_INDEXABLE, OG_IMAGE, abs, canonical, shareImages, waLink, toJ
 import { PinIcon } from '../Icons';
 
 export const metadata = {
-  title: { absolute: 'Vape Blog Gurugram | Flavour Guides, Buying Tips & Brand Comparisons' },
-  description: 'Vape flavour guides, buying tips and brand comparisons for Gurugram (Gurgaon) — Elf Bar, AAOK, IGET & VOOPOO flavours, online ordering and local delivery guides.',
+  title: { absolute: 'Vape Blog Ahmedabad | Flavour Guides, Buying Tips & Brand Comparisons' },
+  description: 'Vape flavour guides, buying tips and brand comparisons for Ahmedabad (Amdavad), Gujarat — Elf Bar, AAOK, IGET & VOOPOO flavours, online ordering and local delivery guides.',
   alternates: canonical('/blog'),
   openGraph: {
     type: 'website',
     locale: 'en_IN',
     siteName: SITE.name,
-    title: 'Vape Blog Gurugram | Flavour Guides, Buying Tips & Brand Comparisons',
-    description: 'Flavour guides, buying tips and brand comparisons for vapers in Gurugram (Gurgaon).',
+    title: 'Vape Blog Ahmedabad | Flavour Guides, Buying Tips & Brand Comparisons',
+    description: 'Flavour guides, buying tips and brand comparisons for vapers in Ahmedabad (Amdavad), Gujarat.',
     url: abs('/blog'),
     images: shareImages([OG_IMAGE]),
   },
@@ -42,25 +42,37 @@ export default function BlogIndexPage() {
 
       <section className="ab-hero loc-hero">
         <div className="ab-hero-glow" aria-hidden="true"></div>
-        <div className="ab-container">
-          <nav className="pd-breadcrumb" aria-label="Breadcrumb">
-            <Link href="/">Home</Link>
-            <span>/</span>
-            <span className="current">Blog</span>
-          </nav>
-          <span className="ab-pill"><PinIcon />Gurugram &amp; Gurgaon</span>
-          <h1 className="ab-title">
-            The Vape Shop <span>Gurugram Blog</span>
-          </h1>
-          <p className="ab-lead">
-            Flavour guides, brand comparisons and honest buying advice for vapers in Gurugram (Gurgaon) — plus how
-            online ordering, delivery and payment actually work when you buy from us.
-          </p>
-          <div className="ab-btn-row">
-            <a href={waLink('Hi, I have a question about a vape flavour or product.')} target="_blank" rel="noreferrer" className="ab-btn ab-btn-wa">
-              Ask on WhatsApp
-            </a>
-            <Link href="/shop" className="ab-btn ab-btn-primary">Shop All Vapes</Link>
+        <div className="ab-container ab-hero-grid">
+          <div className="ab-hero-text">
+            <nav className="pd-breadcrumb" aria-label="Breadcrumb">
+              <Link href="/">Home</Link>
+              <span>/</span>
+              <span className="current">Blog</span>
+            </nav>
+            <span className="ab-pill"><PinIcon />Ahmedabad &amp; Gujarat</span>
+            <h1 className="ab-title">
+              The Vape Shop <span>Ahmedabad Blog</span>
+            </h1>
+            <p className="ab-lead">
+              Flavour guides, brand comparisons and honest buying advice for vapers in Ahmedabad (Gujarat) — plus how
+              online ordering, delivery and payment actually work when you buy from us.
+            </p>
+            <div className="ab-btn-row">
+              <a href={waLink('Hi, I have a question about a vape flavour or product.')} target="_blank" rel="noreferrer" className="ab-btn ab-btn-wa">
+                Ask on WhatsApp
+              </a>
+              <Link href="/shop" className="ab-btn ab-btn-primary">Shop All Vapes</Link>
+            </div>
+          </div>
+          <div className="ab-hero-visual blog-hero-visual">
+            <Image
+              src="/assets/blog-hero.png"
+              alt="Colourful disposable vape flavours and devices"
+              width={1536}
+              height={1024}
+              sizes="(max-width: 900px) 92vw, 520px"
+              priority
+            />
           </div>
         </div>
       </section>
@@ -101,7 +113,7 @@ export default function BlogIndexPage() {
       <section className="ab-container ab-cta-wrap">
         <div className="ab-cta">
           <h2>Still Not Sure What to Order?</h2>
-          <p>Tell us your flavour preference, budget or where you are in Gurugram on WhatsApp — we will point you to the right product.</p>
+          <p>Tell us your flavour preference, budget or where you are in Ahmedabad on WhatsApp — we will point you to the right product.</p>
           <div className="ab-btn-row ab-btn-row-center">
             <a href={waLink('Hi, I want help choosing a vape.')} target="_blank" rel="noreferrer" className="ab-btn ab-btn-wa">
               Ask on WhatsApp

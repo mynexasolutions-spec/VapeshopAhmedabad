@@ -2,8 +2,8 @@ import Link from 'next/link';
 import { SITE, SEO_ROBOTS, canonical, waLink } from '../../data/site';
 
 export const metadata = {
-  title: { absolute: 'Terms & Conditions | Vape Shop Gurugram' },
-  description: 'Terms and conditions for ordering from Vape Shop Gurugram, including age restrictions, ordering, pricing and delivery terms.',
+  title: { absolute: 'Terms & Conditions | Vape Shop Ahmedabad' },
+  description: 'Terms and conditions for ordering from Vape Shop Ahmedabad, including age restrictions, ordering, pricing and delivery terms.',
   alternates: canonical('/terms-conditions'),
   robots: SEO_ROBOTS,
 };
@@ -45,7 +45,7 @@ export default function TermsPage() {
           </p>
           <h2>Delivery</h2>
           <p>
-            We aim for 30-40 minute express delivery across central Gurugram, and reasonable delivery times for
+            We aim for 30-40 minute express delivery across central Ahmedabad, and reasonable delivery times for
             outer areas, but delivery windows are estimates and may vary with traffic, stock and order volume.
           </p>
           <h2>Payment</h2>
