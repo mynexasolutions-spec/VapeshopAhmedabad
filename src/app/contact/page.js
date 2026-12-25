@@ -5,7 +5,7 @@ import { PinIcon } from '../Icons';
 
 export const metadata = {
   title: { absolute: 'Contact Us | Vape Shop Ahmedabad – WhatsApp Order & Delivery Help' },
-  description: 'Contact Vape Shop Ahmedabad for orders, delivery questions or support. WhatsApp +91 96643 66017, 24/7. Serving SG Highway, Bodakdev, Prahlad Nagar, Satellite, CG Road and all of Ahmedabad, Gujarat.',
+  description: `Contact Vape Shop Ahmedabad for orders, delivery questions or support. WhatsApp ${SITE.phoneDisplay} (24/7) or email ${SITE.email}. Serving SG Highway, Bodakdev, Prahlad Nagar, Satellite, CG Road and all of Ahmedabad, Gujarat.`,
   alternates: canonical('/contact'),
 };
 
@@ -27,10 +27,10 @@ const cards = [
     icon: <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.967.361 1.917.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.893.339 1.843.573 2.81.7A2 2 0 0 1 22 16.92z" />,
   },
   {
-    title: 'Delivery Area',
-    text: 'We deliver across Ahmedabad (Gujarat) — SG Highway, Bodakdev, Prahlad Nagar, Satellite, CG Road and every area in between.',
-    action: { label: 'See All Delivery Areas', href: '/vape-shop' },
-    icon: <><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></>,
+    title: 'Email Us',
+    text: 'For general inquiries, feedback or order support by email, write to us anytime and our team will reply promptly.',
+    action: { label: SITE.email, href: `mailto:${SITE.email}` },
+    icon: <><rect x="2" y="4" width="20" height="16" rx="2" /><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" /></>,
   },
 ];
 
@@ -106,7 +106,12 @@ export default function ContactPage() {
               {c.action.href.startsWith('/') ? (
                 <Link href={c.action.href} className="contact-card-link">{c.action.label}</Link>
               ) : (
-                <a href={c.action.href} target={c.action.href.startsWith('tel:') ? undefined : '_blank'} rel={c.action.href.startsWith('tel:') ? undefined : 'noreferrer'} className="contact-card-link">{c.action.label}</a>
+                <a
+                  href={c.action.href}
+                  target={c.action.href.startsWith('tel:') || c.action.href.startsWith('mailto:') ? undefined : '_blank'}
+                  rel={c.action.href.startsWith('tel:') || c.action.href.startsWith('mailto:') ? undefined : 'noreferrer'}
+                  className="contact-card-link"
+                >{c.action.label}</a>
               )}
             </div>
           ))}
@@ -122,6 +127,7 @@ export default function ContactPage() {
           </p>
           <p>
             Phone / WhatsApp: <a href={waLink('Hi, I want to order a vape.')} target="_blank" rel="noreferrer">{SITE.phoneDisplay}</a><br />
+            Email: <a href={`mailto:${SITE.email}`}>{SITE.email}</a><br />
             Hours: Open 24/7 for WhatsApp orders
           </p>
           <p>

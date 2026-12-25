@@ -11,9 +11,10 @@ export const SITE = {
   cityAlt: 'Amdavad',
   state: 'Gujarat',
   stateCode: 'IN-GJ',
-  phoneDisplay: '+91 96643 66017',
-  phoneE164: '+919664366017',
-  whatsapp: '919664366017',
+  phoneDisplay: '+91 92521 99767',
+  phoneE164: '+919252199767',
+  whatsapp: '919252199767',
+  email: 'manojkumarsk462@gmail.com',
   address: {
     // TODO: replace with the exact shop address (must match the Google Business Profile).
     street: 'SG Highway, Bodakdev',

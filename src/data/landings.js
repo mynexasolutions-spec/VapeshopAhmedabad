@@ -536,7 +536,7 @@ export const landings = [
       },
       {
         q: 'What is the WhatsApp number for vape orders in Ahmedabad?',
-        a: 'Our WhatsApp number is +91 96643 66017. We take orders 24/7.',
+        a: 'Our WhatsApp number is +91 92521 99767. We take orders 24/7.',
       },
       {
         q: 'Do I need to pay in advance?',

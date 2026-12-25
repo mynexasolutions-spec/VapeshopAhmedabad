@@ -123,7 +123,7 @@ export default function Home() {
           muted
           playsInline
           preload="auto"
-          aria-label="Elf Bar and VOOPOO vape showcase video"
+          aria-label="AVOVO, Elf Bar, VOOPOO and OXBAR vape showcase video"
         >
           <source src="/assets/hero-showcase.mp4" type="video/mp4" />
         </video>
