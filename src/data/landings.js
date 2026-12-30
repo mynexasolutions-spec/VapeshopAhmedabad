@@ -12,6 +12,8 @@
 //   maxPrice - only show products at or under this price (Rs.), cheapest first
 //   priceTable - true shows a price range per category, computed from data/products.js
 
+import { SITE } from './site';
+
 export const landings = [
   {
     slug: 'vape-shop-ahmedabad',
@@ -536,7 +538,7 @@ export const landings = [
       },
       {
         q: 'What is the WhatsApp number for vape orders in Ahmedabad?',
-        a: 'Our WhatsApp number is +91 92521 99767. We take orders 24/7.',
+        a: `Our WhatsApp number is ${SITE.phoneDisplay}. We take orders 24/7.`,
       },
       {
         q: 'Do I need to pay in advance?',
